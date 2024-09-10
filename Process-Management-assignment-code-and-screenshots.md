@@ -15,7 +15,8 @@ Question 4 code:
 # a) If an instance of it is not running already, it starts Google Chrome web browser and directs it Champlain.edu
 # b) If an instance is already running, stops it
 
-#I get an error at the condition, but it still runs past and executes what I want it to... Don't undrstand why its throwing an error yet still works
+#I get an error at the condition, but it still runs past and executes what I want it to... Don't understand why its throwing an error yet still works
+
 if(!(Get-Process -Name chrome))
 {
     Start-Process 'C:\Program Files\Google\Chrome\Application\chrome.exe' -ArgumentList '--start-fullscreen', 'https://www.champlain.edu/'
